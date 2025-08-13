@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venkat Dhanush | Portfolio</title>
+  <meta name="description" content="Portfolio of Venkat Dhanush Chillagattu — Data Engineer, Machine Learning Enthusiast, and IoT Developer.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script>tailwind.config = {darkMode: 'class'}</script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 font-sans">
+  <nav class="fixed w-full bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm shadow z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <a href="#" class="text-2xl font-bold tracking-tight">Dhanush CV</a>
+      <ul class="hidden sm:flex gap-6">
+        <li><a href="#about" class="hover:text-blue-500">About</a></li>
+        <li><a href="#skills" class="hover:text-blue-500">Skills</a></li>
+        <li><a href="#experience" class="hover:text-blue-500">Experience</a></li>
+        <li><a href="#projects" class="hover:text-blue-500">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-500">Contact</a></li>
+      </ul>
+      <div class="flex items-center gap-2">
+        <a href="VenkatDhanush_220961098.pdf" download class="hidden sm:inline px-3 py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700">Resume</a>
+        <button id="themeToggle" class="p-2 rounded-full bg-gray-200 dark:bg-gray-700">🌓</button>
+      </div>
+    </div>
+  </nav>
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-4 pt-16" data-aos="fade-up">
+    <h1 class="text-4xl md:text-5xl font-extrabold">Venkat Dhanush Chillagattu</h1>
+    <p class="mt-3 text-lg md:text-xl opacity-90">Data Engineer • Machine Learning Enthusiast • IoT Developer</p>
+    <div class="mt-6 flex flex-wrap justify-center gap-3">
+      <a href="VenkatDhanush_220961098.pdf" download class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700">Download Resume</a>
+      <a href="https://github.com/Dhanush0506" target="_blank" class="px-4 py-2 border rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">GitHub</a>
+      <a href="https://linkedin.com/in/dhanush-cv-5a7626312" target="_blank" class="px-4 py-2 border rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">LinkedIn</a>
+    </div>
+  </section>
+  <section id="skills" class="bg-gray-100 dark:bg-gray-800 py-16 px-4" data-aos="fade-left">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold mb-8">Skills</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div><h3 class="font-semibold">Programming</h3><p>Python, SQL, C++, JavaScript, C, MATLAB</p></div>
+        <div><h3 class="font-semibold">Data & Analytics</h3><p>PySpark, Pandas, NumPy, Power BI, TensorFlow, PyTorch</p></div>
+        <div><h3 class="font-semibold">Cloud Platforms</h3><p>AWS, Azure, GCP, Firebase</p></div>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="py-16 px-4" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold mb-8">Projects</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <article class="p-5 bg-white dark:bg-gray-900 rounded-xl shadow"><h3 class="font-semibold">AWS IoT Device Query API</h3></article>
+        <article class="p-5 bg-white dark:bg-gray-900 rounded-xl shadow"><h3 class="font-semibold">Stock Analysis Dashboard</h3></article>
+        <article class="p-5 bg-white dark:bg-gray-900 rounded-xl shadow"><h3 class="font-semibold">Financial Fraud Detection</h3></article>
+        <article class="p-5 bg-white dark:bg-gray-900 rounded-xl shadow"><h3 class="font-semibold">Spotify Analytics Dashboard</h3></article>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="max-w-6xl mx-auto py-16 px-4 text-center" data-aos="fade-up">
+    <h2 class="text-3xl font-bold mb-4">Contact</h2>
+    <p>Email: <a href="mailto:cvenkat.dhanush@gmail.com" class="text-blue-600">cvenkat.dhanush@gmail.com</a></p>
+  </section>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+    });
+    if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark');
+  </script>
+</body>
+</html>
